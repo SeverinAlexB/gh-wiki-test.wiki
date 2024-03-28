@@ -1,4 +1,2 @@
 - [Home](Home)
-- subfolder
-    - [file1](file1)
-    - [file2](file2)
+- [Wiki Contributions](Wiki Contributions)
