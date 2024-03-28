@@ -1,4 +1,4 @@
-- [Home][./Home.md]
+- [Home](./Home.md)
 - subfolder
-    - [file1][./subfolder/file1.md]
-    - [file2][./subfolder/file2.md]
+    - [file1](./subfolder/file1.md)
+    - [file2](./subfolder/file2.md)
