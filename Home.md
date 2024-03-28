@@ -1,1 +1,3 @@
-Welcome to the gh-wiki-test wiki!
+This is the home wiki page.
+
+Update: 1
